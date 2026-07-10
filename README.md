@@ -93,7 +93,7 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 <p>
 
-<a href= www.linkedin.com/in/myilraj>
+<a href="https://www.linkedin.com/in/myilraj">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
