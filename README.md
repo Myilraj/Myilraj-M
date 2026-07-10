@@ -61,9 +61,9 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Myilraj-M&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?user=Myilraj-M&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myilraj-M&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?user=Myilraj-M&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -73,7 +73,7 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=Myilraj-M &theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=Myilraj-M&theme=tokyonight"/>
 
 </p>
 
@@ -83,7 +83,7 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Myilraj-M &theme=algolia&margin-w=10"/>
+<img src="https://github-profile-trophy.vercel.app/?user=Myilraj-M &theme=algolia&margin-w=10"/>
 
 </p>
 
@@ -107,7 +107,7 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 ## 👀 Profile Views
 
-<img src="https://komarev.com/ghpvc/?username=Myilraj-M&color=blue"/>
+<img src="https://komarev.com/ghpvc/?user=Myilraj-M&color=blue"/>
 
 ---
 
