@@ -63,7 +63,7 @@ Responsive personal portfolio using HTML, CSS and JavaScript.
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Myilraj-M&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myilaj-M&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myilraj-M&layout=compact&theme=tokyonight"/>
 
 </p>
 
